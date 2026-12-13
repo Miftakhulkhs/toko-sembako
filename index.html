@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Kasir & Cek Harga Sembako</title>
+  <title>Toko Ita</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
@@ -1704,7 +1704,7 @@ function doPost(e) {
 
       function showReceiptModal(tx) {
         activeReceiptTx = tx;
-        const store = settings.storeName || 'Toko Sembako';
+        const store = settings.storeName || 'TOKO ITA';
         const rowsHtml = (tx.items || []).map(i => `
           <div class="flex justify-between gap-2">
             <div class="min-w-0">
