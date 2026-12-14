@@ -538,7 +538,7 @@
       <div class="p-4 space-y-4 overflow-y-auto text-sm">
         <div>
           <label class="block text-xs font-semibold text-slate-600 mb-1">Nama Toko (tampil di struk)</label>
-          <input type="text" id="settingStoreName" placeholder="Toko Sembako" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <input type="text" id="settingStoreName" placeholder="Toko Ita" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
         </div>
 
         <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3 space-y-2">
@@ -608,16 +608,8 @@ function doPost(e) {
       const DEFAULT_PRODUCTS = [
         { id: 'p1', barcode: '8998866200011', name: 'Indomie Goreng Original', price: 3200, unit: 'pcs' },
         { id: 'p2', barcode: '8992761111014', name: 'Aqua Botol 600ml', price: 3500, unit: 'botol' },
-        { id: 'p3', barcode: '8999999036478', name: 'Minyak Goreng Bimoli 1L', price: 18500, unit: 'pouch' },
-        { id: 'p4', barcode: '8992741921015', name: 'Kecap Manis Bango 210ml', price: 11500, unit: 'pouch' },
-        { id: 'p5', barcode: '8991002101234', name: 'Kopi Kapal Api Special 165g', price: 16000, unit: 'pcs' },
-        { id: 'p6', barcode: '8998866600125', name: 'Sabun Lifebuoy Total 10', price: 4500, unit: 'pcs' },
-        { id: 'c1', barcode: '', name: 'Beras Premium (1 kg)', price: 15000, unit: 'kg' },
-        { id: 'c2', barcode: '', name: 'Telur Ayam Negeri (1 kg)', price: 28000, unit: 'kg' },
-        { id: 'c3', barcode: '', name: 'Gula Pasir (1 kg)', price: 17500, unit: 'kg' },
-        { id: 'c4', barcode: '', name: 'Gula Pasir (1/4 kg)', price: 4500, unit: '1/4 kg' },
-        { id: 'c5', barcode: '', name: 'Gas LPG 3 kg', price: 20000, unit: 'pcs' },
-        { id: 'c6', barcode: '', name: 'Galon Isi Ulang', price: 6000, unit: 'pcs' }
+        { id: 'p3', barcode: '8999999036478', name: 'Minyak Goreng Bimoli 1L', price: 18500, unit: 'pouch' }, 
+        { id: 'c1', barcode: '', name: 'Galon Isi Ulang', price: 6000, unit: 'pcs' }
       ];
 
       let settings = loadSettings();
